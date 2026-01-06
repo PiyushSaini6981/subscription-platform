@@ -1,14 +1,13 @@
-import express, { Request, Response, NextFunction } from "express";
-import mongoose from "mongoose";
 import cors from "cors";
 import dotenv from "dotenv";
+import express from "express";
+import mongoose from "mongoose";
 
+import helmet from "helmet";
 import authRoutes from "./routes/auth.routes";
-import userRoutes from "./routes/user.routes";
 import contentRoutes from "./routes/content.routes";
 import subscriptionRoutes from "./routes/subscription.routes";
-import { sendError } from "./utils/response";
-import helmet from "helmet";
+import userRoutes from "./routes/user.routes";
 
 dotenv.config();
 

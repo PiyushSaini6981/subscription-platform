@@ -10,7 +10,6 @@
     "type-check": "tsc --noEmit"
   },
   "keywords": [],
-  "type": "module",
   "author": "",
   "license": "ISC",
   "dependencies": {

@@ -30,7 +30,7 @@
     "outDir": "./dist",
     "strict": true,
     "esModuleInterop": true,
-    "ignoreDeprecations": "6.0",
+    // "ignoreDeprecations": "6.0",
     "moduleResolution": "node",
     "skipLibCheck": true,
     "sourceMap": true,

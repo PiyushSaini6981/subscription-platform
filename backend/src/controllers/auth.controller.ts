@@ -71,8 +71,6 @@ export const login = async (
       return;
     }
 
-    console.log("user", user);
-
     // Generate token
     const token = generateToken(user._id.toString());
 
